@@ -1,0 +1,18 @@
+command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+env:
+  - name: ENV
+    value: "production"
+  - name: PORT
+    value: "8000"
+  - name: DEBUG
+    value: "False"
+  - name: DATABRICKS_WAREHOUSE_ID
+    value: "<WAREHOUSE_ID>"
+  - name: LAKEBASE_INSTANCE
+    value: "<LAKEBASE_INSTANCE>"
+  - name: LAKEBASE_HOST
+    value: "<LAKEBASE_HOST>"
+  - name: LAKEBASE_USE_OAUTH
+    value: "true"
+  # DATABRICKS_CLIENT_ID is auto-injected by Databricks Apps from the app's service principal

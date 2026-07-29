@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Databricks workspace sync state
+.databricks/
+.databricks-sync/
+
+# SQLite local dev DB
+*.db
+*.sqlite
+
+# IDE / local tooling
+.vscode/
+.idea/
+*.swp
+.DS_Store
+.claude/
+
+# Logs
+*.log
+
+# Build artifacts (NOT static/ — that holds the shipped React bundle)
+dist/
+build/
